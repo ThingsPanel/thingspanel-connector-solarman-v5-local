@@ -1,0 +1,5 @@
+# P048 acceptance
+Task free; independent code, exact pinned source/rights and duplicate review documented. Two-word source registers only FC03 offsets 86,63,16. No arbitrary register access or writes; no live device call.
+- Code, SDK form/discovery, stable logger serial/slave hash and original device_number / remote_id, mock reconciliation/credential rotation/reconnect/online/offline/unbind, isolated local TCP byte and real MQTT wire replay passed. Golden bytes independently verified, swapped 32-bit decode, zero/high-word value, padding and failure paths documented in test-results.txt.
+- Platform official v1.4.10 isolated runner acceptance dispatched separately; no physical device, official platform pass or formal release claimed until evidence. Actual logger firmware, native V5 reachability and inverter register map unverified on equipment.
+- SDK owner grant and module/Go/reference license texts preserved, first-party connector no new LICENSE declaration. Public source repository authorized but marketplace, image registry and release not performed.

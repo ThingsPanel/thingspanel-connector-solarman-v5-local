@@ -1,0 +1,39 @@
+{
+  "id": "solarman-v5-local",
+  "version": "1.0.0",
+  "kind": "service",
+  "description": "Deye Micro Solarman V5 local read-only meter",
+  "image_id": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "image_platform": "linux/arm64",
+  "entrypoint": "/app",
+  "args": [],
+  "env": [
+    "CONNECTOR_SERVICE_IDENTIFIER=solarman-v5-local",
+    "CONNECTOR_INSTANCE_ID=solarman-v5-local-1",
+    "THINGSPANEL_BACKEND_URL=http://backend:9999",
+    "TP_MQTT_BROKER=tcp://mosquitto:1883",
+    "SOLARMAN_ALLOWED_CIDRS=192.0.2.10/32"
+  ],
+  "health": {
+    "port": 9001,
+    "path": "/health"
+  },
+  "platform": {
+    "binding": "none",
+    "service_identifier": "solarman-v5-local",
+    "http_port": 9001,
+    "service_plugin": {
+      "name": "solarman-v5-local",
+      "service_type": 2,
+      "description": "Deye Micro Solarman V5 local read-only meter",
+      "config": {
+        "sub_topic_prefix": "plugin/solarman-v5-local/",
+        "http_address": "{alias}:{http_port}"
+      }
+    },
+    "network_alias": "solarman-v5-local"
+  },
+  "identity": {
+    "token_env": "TP_PLUGIN_RUNTIME_TOKEN"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "evcc_revision": "458a0261dd771587cf944ce4dc2971eade9f9942",
+  "solarman_go_tag": "v0.4.0",
+  "solarman_go_annotated_tag_sha": "71c3fc9ef82a1ee6c99114529ca1fe4e4d0b1ea8",
+  "solarman_go_commit": "23e0e872869c7c26cfd7881ee5e7257335beb242",
+  "sources": [
+    {
+      "url": "https://github.com/evcc-io/evcc/blob/458a0261dd771587cf944ce4dc2971eade9f9942/plugin/solarman.go",
+      "sha256": "ce5f454fb23689bd9366d5f0db3463cebc12cc259634664b3be1ca675b319522"
+    },
+    {
+      "url": "https://github.com/evcc-io/evcc/blob/458a0261dd771587cf944ce4dc2971eade9f9942/plugin/solarman_test.go",
+      "sha256": "5bf34c20228ca009bfe7c24cacee0ff28932ad1aaece6ba651fd6641798ac43a"
+    },
+    {
+      "url": "https://github.com/evcc-io/evcc/blob/458a0261dd771587cf944ce4dc2971eade9f9942/templates/definition/meter/deye-mi-solarman.yaml",
+      "sha256": "72495a9ec9b8a4e6953b80fff54ba294d675df88f151bb79dd6212bbee775249"
+    },
+    {
+      "url": "https://github.com/evcc-io/evcc/blob/458a0261dd771587cf944ce4dc2971eade9f9942/go.mod",
+      "sha256": "94f2eda841bd3d638e1d29a052bf7916ebaad2ef1b532db0bfa1855ef83b9ed2"
+    },
+    {
+      "url": "https://github.com/evcc-io/evcc/blob/458a0261dd771587cf944ce4dc2971eade9f9942/LICENSES/exclusions.md",
+      "sha256": "11c44b042f4eef11ec4f47d10e5c17c0dd6f3fd4007e3dde1655104bf845ce59"
+    },
+    {
+      "url": "https://github.com/404GamerNotFound/solarman-go/blob/23e0e872869c7c26cfd7881ee5e7257335beb242/solarman.go",
+      "sha256": "c699b6d4bb440b9565e7303f2a3c897c128966795081fedfc6bf44b738766339"
+    },
+    {
+      "url": "https://github.com/404GamerNotFound/solarman-go/blob/23e0e872869c7c26cfd7881ee5e7257335beb242/solarman_test.go",
+      "sha256": "52ef10a8fcc889b97a9461bab0ef1c4833f5d0d66dde60bd8326210cddb2debe"
+    },
+    {
+      "url": "https://github.com/404GamerNotFound/solarman-go/blob/23e0e872869c7c26cfd7881ee5e7257335beb242/LICENSE",
+      "sha256": "d7e4378d10b1fb05d00e827ebb993e3602ce152125654c4db387eb9bd169c213"
+    },
+    {
+      "url": "https://github.com/404GamerNotFound/solarman-go/blob/23e0e872869c7c26cfd7881ee5e7257335beb242/README.md",
+      "sha256": "8a146e2ea39d984172999a84b08b788439116bfff0e423aa4c077d3957736a77"
+    }
+  ],
+  "protocol_cross_reference": "https://pysolarmanv5.readthedocs.io/en/stable/solarmanv5_protocol.html",
+  "map": [
+    "86 FC03 uint32s \u00d70.1 W",
+    "63 FC03 uint32s \u00d70.1 kWh",
+    "16 FC03 uint32s \u00d70.1 W"
+  ],
+  "license_review": "evcc MIT generic files no sponsor header; solarman-go MIT license at pinned v0.4.0 retained. No upstream write functions or dependency used. Proprietary protocol facts only; no vendor rights assertion. Narrow new implementation.",
+  "hardware_source_limit": "No exact vendor firmware connectivity verified; no live connection or device changes."
+}

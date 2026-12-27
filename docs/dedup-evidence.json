@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-12-27T19:37:41.472459+00:00",
+  "org": "ThingsPanel",
+  "repo_count": 263,
+  "open_pr_count": 54,
+  "public_market_count": 16,
+  "market_endpoint": "https://r.thingspanel.cn/api/market/templates?page=1&page_size=100",
+  "keywords": "solarman|deye|sunsynk|solar.man|\u5fb7\u4e1a",
+  "repo_pr_market_local_matches": [],
+  "exact_repo_lookup": "404",
+  "reuse": "T002 existing Deye hybrid Modbus maps not compatible with Deye Micro Solarman V5; existing plain Modbus plugin lacks V5 transport, P001 is HTTP."
+}

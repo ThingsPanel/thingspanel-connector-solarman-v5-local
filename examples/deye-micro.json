@@ -1,0 +1,8 @@
+{
+  "host": "192.0.2.10",
+  "port": 8899,
+  "logger_serial": "1234567890",
+  "modbus_id": 1,
+  "interval_seconds": 30,
+  "timeout_seconds": 10
+}
