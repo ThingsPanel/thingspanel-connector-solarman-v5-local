@@ -23,3 +23,6 @@ TP-819-v2 免费独立服务插件。仅限 Deye Micro inverter (Solarman V5 log
 ## 证据与许可
 来源：任务固定 evcc 458a0261dd771587cf944ce4dc2971eade9f9942 的 deye-mi-solarman.yaml 和 plugin/solarman.go；协议参考该插件固定 solarman-go v0.4.0 MIT tag（23e0e872869c7c26cfd7881ee5e7257335beb242）及 pysolarmanv5 公共协议文档。独立窄实现，不引入第三方通用写能力或原始源码控制路径，仅参考协议格式及点位事实并保留参考 MIT。实际厂家具体固件协议兼容未通过真机确认。来源哈希、查重证据、测试结果在 docs/。
 SDK v1.1.0 由所有者 zjhong 在开放 PR #1 b9d144ebf337200717dd606f10512f69ebc5607b 明确授权覆盖 fa39f24。精确 SDK LICENSE / LICENSE_SCOPE、Go LICENSE/PATENTS 和第三方模块、参考协议 MIT 在 licenses/。本仓库免费基础第一方代码已获权利人 Apache-2.0 授权，范围见 LICENSE_SCOPE.md。
+
+## 1.0.1 stock-installer compatibility candidate
+Test-only candidate based on accepted licensed source b5ce1e994d757c8abf195a0efc80384bff3e02fa; not a release. Nonroot runtime UID:GID 65534:65534 for stock v1.4.10 importer. Operator must explicitly configure SOLARMAN_ALLOWED_CIDRS with authorized destination CIDR(s) before installing; no default and universal /0 forbidden. Read-only data scope and license notices unchanged. Synthetic platform evidence and physical hardware acceptance remain distinct.

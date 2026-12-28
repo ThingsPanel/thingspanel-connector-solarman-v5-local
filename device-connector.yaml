@@ -4,9 +4,9 @@ metadata:
   name: solarman-v5-local
   displayName: "Solarman V5 本地微型逆变器（只读）"
   connectorKey: solarman-v5-local
-  version: "1.0.0"
+  version: "1.0.1"
 spec:
-  image: registry.example.com/thingspanel/thingspanel-connector-solarman-v5-local:1.0.0
+  image: registry.example.com/thingspanel/thingspanel-connector-solarman-v5-local:1.0.1
   httpPort: 9001
   healthCheckPath: /health
   mqttTopicPrefix: "plugin/solarman-v5-local/"
@@ -17,7 +17,7 @@ spec:
   envVars:
     LOG_LEVEL: "info"
     SERVICE_SYNC_INTERVAL: "60s"
-    SOLARMAN_ALLOWED_CIDRS: "192.0.2.10/32"
+    SOLARMAN_ALLOWED_CIDRS: ""
   resources:
     cpuRequest: "100m"
     memoryRequest: "64Mi"
